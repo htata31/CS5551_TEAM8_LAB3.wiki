@@ -172,9 +172,9 @@ GUI
 
 contribution by
 
-**Saran** :
+**Saran** :REST service, Node Module
 
-**Harish** : 
+**Harish** : MangoDB CRUD Operations, Heroku Deployment
 
 ****YOUTUBE LINK****
 
