@@ -174,7 +174,7 @@ contribution by
 
 **Saran** :REST service, Node Module
 
-**Harish** : MangoDB CRUD Operations, Heroku Deployment
+**Harish** : MongoDB CRUD Operations, Heroku Deployment
 
 ****YOUTUBE LINK****
 https://youtu.be/YxiF2I9ARU8
